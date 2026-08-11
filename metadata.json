@@ -1,0 +1,7 @@
+{
+  "name": "Childline Bot Admin",
+  "description": "Admin login dashboard for Childline bot with Low, Medium, and High priority columns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
